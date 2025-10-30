@@ -1,0 +1,13 @@
+//1.2). Create class Product (pid, price, quantity) with parameterized constructor.
+public class Product {
+    int pid;
+    double price;
+    int quantity;
+
+    // Parameterized constructor
+    public Product(int pid, double price, int quantity) {
+        this.pid = pid;
+        this.price = price;
+        this.quantity = quantity;
+    }
+}
